@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Drazzik.xyz</title>
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <meta name="description" content="Terms of Service for Drazzik.xyz - Premium Gaming Experience">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --neon-blue: #00f3ff;
+            --neon-purple: #d100ff;
+            --neon-pink: #ff00c8;
+            --dark-bg: #0a0a14;
+            --darker-bg: #05050c;
+            --card-bg: #12121f;
+            --light-text: #ffffff;
+            --gray-text: #a0a0b0;
+            --gradient-neon: linear-gradient(45deg, var(--neon-blue) 0%, var(--neon-purple) 50%, var(--neon-pink) 100%);
+            --gradient-dark: linear-gradient(135deg, #0a0a14 0%, #05050c 100%);
+            --shadow-neon: 0 0 15px rgba(0, 243, 255, 0.5);
+            --shadow-dark: 0 10px 30px rgba(0, 0, 0, 0.6);
+            --border-radius: 12px;
+            --border-radius-lg: 20px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            color: var(--light-text);
+            background-color: var(--dark-bg);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(28, 10, 46, 0.4) 0%, transparent 40%),
+                radial-gradient(circle at 85% 30%, rgba(15, 30, 50, 0.4) 0%, transparent 40%);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Oxanium', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+            color: var(--light-text);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Age Disclaimer */
+        .age-disclaimer {
+            background: var(--gradient-neon);
+            text-align: center;
+            padding: 8px 0;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--darker-bg);
+            position: relative;
+            z-index: 1001;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 32px;
+            left: 0;
+            width: 100%;
+            padding: 20px 0;
+            z-index: 1000;
+            transition: all 0.4s ease;
+        }
+
+        header.scrolled {
+            background-color: rgba(10, 10, 20, 0.95);
+            padding: 12px 0;
+            top: 0;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+
+        .logo-container {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1002;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-neon);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 8px;
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.6);
+            animation: pulse 2s infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 20px rgba(0, 243, 255, 0.6); }
+            100% { box-shadow: 0 0 30px rgba(209, 0, 255, 0.8); }
+        }
+
+        .logo-icon i {
+            color: var(--darker-bg);
+            font-size: 28px;
+        }
+
+        .logo-text {
+            font-family: 'Oxanium', sans-serif;
+            font-weight: 700;
+            font-size: 20px;
+            color: var(--light-text);
+            letter-spacing: 2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 32px;
+        }
+
+        .nav-link {
+            color: var(--light-text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            font-size: 16px;
+            padding: 8px 0;
+        }
+
+        .nav-link:hover {
+            color: var(--neon-blue);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-neon);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--light-text);
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1003;
+        }
+
+        /* Page content */
+        .page-content {
+            padding: 150px 0 80px;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-neon);
+            border-radius: 2px;
+        }
+
+        /* Terms Content */
+        .terms-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .terms-card {
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius-lg);
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-dark);
+            position: relative;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+
+        .terms-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-neon);
+        }
+
+        .terms-intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .terms-section {
+            margin-bottom: 25px;
+        }
+
+        .terms-section h3 {
+            color: var(--neon-blue);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .terms-section p {
+            color: var(--gray-text);
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        .terms-list {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .terms-list li {
+            margin-bottom: 10px;
+            color: var(--gray-text);
+            line-height: 1.6;
+        }
+
+        .terms-list li strong {
+            color: var(--neon-blue);
+        }
+
+        .highlight-box {
+            background: rgba(0, 243, 255, 0.1);
+            border-left: 4px solid var(--neon-blue);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin: 25px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            color: var(--light-text);
+        }
+
+        .definition-list {
+            margin: 15px 0;
+        }
+
+        .definition-list dt {
+            color: var(--neon-blue);
+            font-weight: 600;
+            margin-top: 15px;
+        }
+
+        .definition-list dd {
+            color: var(--gray-text);
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--gradient-neon);
+            color: var(--darker-bg);
+            box-shadow: var(--shadow-neon);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 243, 255, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--neon-blue);
+            border: 2px solid var(--neon-blue);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(0, 243, 255, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mt-4 {
+            margin-top: 2rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--card-bg);
+            color: var(--light-text);
+            padding: 70px 0 36px;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(45deg, transparent 65%, rgba(0, 243, 255, 0.05) 65%, rgba(0, 243, 255, 0.05) 70%, transparent 70%),
+                linear-gradient(-45deg, transparent 65%, rgba(209, 0, 255, 0.05) 65%, rgba(209, 0, 255, 0.05) 70%, transparent 70%);
+            background-size: 50px 50px;
+            z-index: 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-column h3 {
+            font-size: 1.25rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            text-align: center;
+            color: var(--neon-blue);
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 30px;
+            height: 3px;
+            background: var(--gradient-neon);
+        }
+
+        .footer-links {
+            list-style: none;
+            text-align: center;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--gray-text);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--neon-blue);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--light-text);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--gradient-neon);
+            color: var(--darker-bg);
+            transform: translateY(-3px);
+        }
+
+        .legal-notice {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            text-align: center;
+            color: var(--gray-text);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--gray-text);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .responsible-gaming {
+            margin-top: 2rem;
+        }
+
+        .responsible-gaming h5 {
+            margin-bottom: 1rem;
+            color: var(--gray-text);
+            text-align: center;
+        }
+
+        .responsible-logos {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .age-disclaimer {
+                font-size: 0.7rem;
+                padding: 8px 0;
+            }
+            
+            header {
+                top: 32px;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .terms-card {
+                padding: 25px;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--card-bg);
+                width: 100%;
+                height: 100vh;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+                padding: 100px 0 30px;
+                gap: 0;
+                z-index: 1000;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .logo-container {
+                position: static;
+                transform: none;
+                order: -1;
+            }
+            
+            .header-container {
+                justify-content: space-between;
+            }
+            
+            .logo {
+                flex-direction: row;
+                gap: 10px;
+            }
+            
+            .logo-text {
+                font-size: 18px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .page-content {
+                 padding: 140px 0 80px;
+            }
+            
+            .terms-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Age Disclaimer -->
+    <div class="age-disclaimer">
+        <div class="container">
+            <p>DRAZZIK.XYZ IS A PREMIUM GAMING PLATFORM - YOU MUST BE 18+ TO ACCESS OUR CONTENT</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="play.html" class="nav-link">Play Now</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+            </ul>
+            
+            <div class="logo-container">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-dragon"></i>
+                    </div>
+                    <div class="logo-text">DRAZZIK</div>
+                </a>
+            </div>
+            
+            <ul class="nav-menu">
+                
+                <li><a href="terms.html" class="nav-link active">Terms</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Terms of Service Page Content -->
+    <div class="page-content">
+        <div class="container">
+            <h2 class="section-title">Terms of Service</h2>
+            
+            <div class="terms-container">
+                <div class="terms-card">
+                    <div class="terms-intro">
+                        <h3>Agreement to Terms</h3>
+                        <p>By accessing or using Drazzik.xyz, you agree to be bound by these Terms of Service and all applicable laws and regulations.</p>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>1. Definitions</h3>
+                        <dl class="definition-list">
+                            <dt>"Website" or "Service"</dt>
+                            <dd>Refers to Drazzik.xyz and all associated games, content, and services.</dd>
+                            
+                            <dt>"User", "You", "Your"</dt>
+                            <dd>Refers to the individual accessing or using the Service.</dd>
+                            
+                            <dt>"Company", "We", "Us", "Our"</dt>
+                            <dd>Refers to Drazzik.xyz and its operators.</dd>
+                            
+                            <dt>"Content"</dt>
+                            <dd>Refers to all text, images, graphics, software, and other materials available through the Service.</dd>
+                        </dl>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>2. Eligibility</h3>
+                        <p>To use our Service, you must:</p>
+                        <ul class="terms-list">
+                            <li>Be at least 18 years of age</li>
+                            <li>Have the legal capacity to enter into binding agreements</li>
+                            <li>Use the Service only for personal, non-commercial entertainment purposes</li>
+                            <li>Comply with all applicable laws and regulations</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>3. Account Registration</h3>
+                        <p>Some features of our Service may require account registration. When you create an account, you agree to:</p>
+                        <ul class="terms-list">
+                            <li>Provide accurate, current, and complete information</li>
+                            <li>Maintain the security of your password and account</li>
+                            <li>Accept responsibility for all activities that occur under your account</li>
+                            <li>Notify us immediately of any unauthorized use of your account</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>4. User Conduct</h3>
+                        <p>You agree not to engage in any of the following prohibited activities:</p>
+                        <ul class="terms-list">
+                            <li>Using the Service for any illegal purpose or in violation of any laws</li>
+                            <li>Harassing, threatening, or intimidating other users</li>
+                            <li>Uploading or transmitting viruses or any other malicious code</li>
+                            <li>Attempting to gain unauthorized access to the Service or its related systems</li>
+                            <li>Interfering with or disrupting the Service or servers</li>
+                            <li>Using any automated system to access the Service in a manner that sends more request messages than a human could reasonably produce</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>5. Intellectual Property</h3>
+                        <p>The Service and its original content, features, and functionality are owned by Drazzik.xyz and are protected by international copyright, trademark, and other intellectual property laws.</p>
+                        
+                        <div class="highlight-box">
+                            <p><i class="fas fa-exclamation-circle"></i> You may not copy, reproduce, distribute, transmit, display, sell, license, or otherwise exploit any content from our Service without prior written consent from us.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>6. Virtual Items</h3>
+                        <p>Our Service may include virtual items, points, or credits. You acknowledge and agree that:</p>
+                        <ul class="terms-list">
+                            <li>Virtual items have no monetary value and cannot be redeemed for real money</li>
+                            <li>Virtual items are licensed, not sold, to you</li>
+                            <li>We may manage, regulate, control, modify, or eliminate virtual items at any time</li>
+                            <li>All virtual items are forfeited if your account is terminated or suspended</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>7. Termination</h3>
+                        <p>We may terminate or suspend your account and access to the Service immediately, without prior notice or liability, for any reason, including if you breach these Terms.</p>
+                        <p>Upon termination, your right to use the Service will immediately cease. All provisions of these Terms which by their nature should survive termination shall survive termination.</p>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>8. Limitation of Liability</h3>
+                        <p>In no event shall Drazzik.xyz, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from:</p>
+                        <ul class="terms-list">
+                            <li>Your access to or use of or inability to access or use the Service</li>
+                            <li>Any conduct or content of any third party on the Service</li>
+                            <li>Any unauthorized access to or use of our servers and/or any personal information stored therein</li>
+                            <li>Any interruption or cessation of transmission to or from the Service</li>
+                            <li>Any bugs, viruses, Trojan horses, or the like that may be transmitted to or through the Service</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>9. Changes to Terms</h3>
+                        <p>We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will provide at least 30 days' notice prior to any new terms taking effect.</p>
+                        <p>By continuing to access or use our Service after any revisions become effective, you agree to be bound by the revised terms.</p>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>10. Governing Law</h3>
+                        <p>These Terms shall be governed and construed in accordance with the laws, without regard to its conflict of law provisions.</p>
+                        <p>Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights.</p>
+                    </div>
+                    
+                    <div class="terms-section">
+                        <h3>11. Contact Information</h3>
+                        <p>If you have any questions about these Terms, please contact us at:</p>
+                        <div class="highlight-box">
+                            <p><i class="fas fa-envelope"></i> Email: <a href="mailto:support@drazzik.xyz" style="color: var(--light-text);">support@drazzik.xyz</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-4">
+                        <p>By using our website, you hereby consent to our Terms of Service and agree to its terms.</p>
+                        <p>Last updated: January 2025</p>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <a href="index.html" class="btn btn-primary">Return to Homepage</a>
+                    <a href="play.html" class="btn btn-secondary">Play Games</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <center>
+        <div class="responsible-gaming">
+            <h5>Drazzik.xyz Commitment: Enjoy Responsibly</h5>
+            <div class="responsible-logos">
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,
+                    <svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'>
+                        <rect width='100' height='40' fill='%2312121f' rx='5'/>
+                        <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle'
+                        font-family='Arial' font-size='10' fill='%2300f3ff'>Enjoy Responsibly</text>
+                    </svg>" alt="Enjoy Responsibly">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,
+                    <svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'>
+                        <rect width='100' height='40' fill='%2312121f' rx='5'/>
+                        <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle'
+                        font-family='Arial' font-size='10' fill='%2300f3ff'>18+ Only</text>
+                    </svg>" alt="18+ only">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,
+                    <svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'>
+                        <rect width='100' height='40' fill='%2312121f' rx='5'/>
+                        <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle'
+                        font-family='Arial' font-size='10' fill='%2300f3ff'>Privacy First</text>
+                    </svg>" alt="Privacy First">
+                </a>
+            </div>
+        </div>
+    </center><br>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-column">
+                    <h3>Drazzik.xyz</h3>
+                    <p>
+                        Experience next-level gaming entertainment – immersive virtual worlds, strategic challenges, and global competitions designed exclusively for gaming enthusiasts.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h3>Quick Access</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="play.html">Play Games</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#games">Featured Games</a></li>
+                        <li><a href="#features">Platform Benefits</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal & Policies -->
+                <div class="footer-column">
+                    <h3>Legal Information</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="#">Responsible Gaming</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="footer-column">
+                    <h3>Customer Support</h3>
+                    <ul class="footer-links">
+                        <li>Email: <a href="mailto:support@drazzik.xyz">support@drazzik.xyz</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community Guidelines</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Legal Notice -->
+            <div class="legal-notice">
+                <p><strong>Important Notice:</strong> Drazzik.xyz is exclusively for audiences aged 18+ only. All content is provided for entertainment purposes only. Play responsibly.</p>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Drazzik.xyz. Premium Gaming Entertainment Platform. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            const ageDisclaimer = document.querySelector('.age-disclaimer');
+            const ageDisclaimerHeight = ageDisclaimer.offsetHeight;
+            
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+                header.style.top = '0';
+            } else {
+                header.classList.remove('scrolled');
+                header.style.top = ageDisclaimerHeight + 'px';
+            }
+        });
+
+        // Set initial header position based on age disclaimer height
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('header');
+            const ageDisclaimer = document.querySelector('.age-disclaimer');
+            if (ageDisclaimer) {
+                header.style.top = ageDisclaimer.offsetHeight + 'px';
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelectorAll('.nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            navMenu.forEach(menu => {
+                menu.classList.toggle('active');
+            });
+            mobileMenuBtn.innerHTML = navMenu[0].classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.forEach(menu => {
+                    menu.classList.remove('active');
+                });
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+    </script>
+</body>
+</html>
